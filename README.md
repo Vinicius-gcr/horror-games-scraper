@@ -1,25 +1,25 @@
 # Horror Games Data Scraper
 
-Coleta automatizada de dados públicos sobre jogos eletrônicos de terror, feita com o [Browse AI](https://www.browse.ai/). O robô percorre a categoria de jogos de terror da Wikipédia em português e exporta os títulos e os links de cada página em CSV.
+Automated collection of public data about horror video games, done with [Browse AI](https://www.browse.ai/). The robot walks through the horror games category of the Portuguese Wikipedia and exports the title and the link of every entry to CSV.
 
-A base pode servir de contexto para chatbots especializados em jogos ou para análises sobre o catálogo do gênero.
+The dataset can be used as context for a chatbot about games or for analysis of the genre catalog.
 
-## Conteúdo do repositório
+## Repository contents
 
-| Arquivo | Descrição |
+| File | Description |
 |---|---|
-| `jogos-de-terror.csv` | Base coletada: 100 registros com as colunas `Position`, `Game Title` e `Game Link` |
-| `relatorio.pdf` | Relatório do trabalho: configuração do robô, execução, capturas de tela, desafios, aspectos éticos e conclusão |
+| `jogos-de-terror.csv` | Collected dataset: 100 records with the columns `Position`, `Game Title` and `Game Link` |
+| `relatorio.pdf` | Work report: robot configuration, execution, screenshots, difficulties, ethical aspects and conclusion |
 
-## Como os dados foram coletados
+## How the data was collected
 
-- **Fonte:** categoria de jogos eletrônicos de terror da Wikipédia em português.
-- **Ferramenta:** Browse AI.
-- **Robô:** treinado para identificar a lista repetitiva de itens da página e capturar título e link de cada jogo.
-- **Resultado:** 100 registros exportados em CSV.
+- **Source:** the horror video games category on the Portuguese Wikipedia.
+- **Tool:** Browse AI.
+- **Robot:** trained to recognize the repeated list of items on the page and to capture the title and the link of each game.
+- **Result:** 100 records exported to CSV.
 
-O link do robô no painel do Browse AI está no final do relatório.
+The link to the robot in the Browse AI panel is at the end of the report.
 
-## Aspectos éticos
+## Ethical aspects
 
-Foram usados apenas dados públicos da Wikipédia. O projeto respeita os termos de uso do site e evita coletas abusivas, sem sobrecarregar o servidor de origem.
+Only public Wikipedia data was used. The project respects the site terms of use and avoids abusive collection that would overload the origin server.
