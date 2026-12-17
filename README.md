@@ -4,6 +4,10 @@ Automated collection of public data about horror video games, done with [Browse 
 
 The dataset can be used as context for a chatbot about games or for analysis of the genre catalog.
 
+![Chart of the franchises that repeat in the collected dataset](docs/dataset-overview.png)
+
+Counts taken straight from `jogos-de-terror.csv`: 100 rows, 74 distinct franchises, 12 of them appearing more than once. Titles were grouped by the part before the parenthesis or the colon, so sequels fall under the same franchise.
+
 ## Repository contents
 
 | File | Description |
